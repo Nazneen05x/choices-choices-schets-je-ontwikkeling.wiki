@@ -14,7 +14,7 @@
 
 `2. Over minder dan een jaar ben je afgestudeerd als Frontender. Weet je al wat je na je studie gaat doen? Wil je al aan het werk? Zo ja, waar? en in wat voor functie? Wil je doorstuderen? Weet je al welke studie?`
 
-Over een jaar werk ik bij een marketing design bureau of een start up. Ik werk dan vier dagen en heb een Front-end developer (junior) functie. Ik wil eerst ervaring op doen en dan misschien later in de toekomst gaan freelance (zzp).
+Over een jaar werk ik bij een marketing design bureau of een start up. Ik werk dan vier dagen en heb een Front-end developer (junior) functie. Ik wil eerst ervaring op doen en dan misschien later in de toekomst gaan freelance (zzp). Uiteindelijk zou ik het fijn vinden om thuis te kunnen werken! huisvrouw developer.
 
 ## Tijdlijn
 
