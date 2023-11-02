@@ -23,3 +23,6 @@ Over een jaar werk ik bij een marketing design bureau of een start up. Ik werk d
 
 `3. Denk na over hoe je die gewenste situatie kan bereiken.`
 `Teken een tijdlijn waarop je de belangrijkste mijlpalen (stage, vrije ruimte, afstuderen) neerzet zoals in het voorbeeld.`
+
+<img width="650" alt="tijdlijn" src="https://github.com/Nazneen05x/choices-choices-schets-je-ontwikkeling/assets/112861261/6b7b1ac1-5640-44cc-8ac4-edfa8cd32279">
+
