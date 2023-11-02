@@ -16,6 +16,9 @@
 
 Over een jaar werk ik bij een marketing design bureau of een start up. Ik werk dan vier dagen en heb een Front-end developer (junior) functie. Ik wil eerst ervaring op doen en dan misschien later in de toekomst gaan freelance (zzp). Uiteindelijk zou ik het fijn vinden om thuis te kunnen werken! huisvrouw developer.
 
+<img width="650" alt="30okt2024" src="https://github.com/Nazneen05x/choices-choices-schets-je-ontwikkeling/assets/112861261/41523bb4-1631-42b8-853a-d2fc95caa467">
+
+
 ## Tijdlijn
 
 `3. Denk na over hoe je die gewenste situatie kan bereiken.`
