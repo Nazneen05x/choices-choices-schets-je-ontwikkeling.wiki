@@ -1,0 +1,20 @@
+# Welcome to the choices-choices-schets-je-ontwikkeling wiki!
+
+## Doel van deze opdracht
+
+`Je kijkt naar de toekomst: naar de stage en daarna. Je reflecteert op de afgelopen periode en brengt in kaart wat er goed gaat en wat er beter kan. Je maakt een tekening (praatplaat), eventueel in de vorm van een metafoor die laat zien hoe je zelf naar deze (gewenste) ontwikkeling kijkt. Je gebruikt de praatplaat als uitgangspunt voor een individueel gesprek met jouw squad leader/coach.`
+
+# Analyseren
+
+## Spinnenwebdiagram
+
+`1. Hoe heb jij afgelopen tijd gewerkt aan de verschillende gedragscriteria? Teken het spinnenwebdiagram over, pak portflow erbij en scoor jezelf: Wat gaat al heel goed en waar moet je de komende periode hard aan werken?`
+
+## 30 oktober 2024 (Over een jaar)
+
+`2. Over minder dan een jaar ben je afgestudeerd als Frontender. Weet je al wat je na je studie gaat doen? Wil je al aan het werk? Zo ja, waar? en in wat voor functie? Wil je doorstuderen? Weet je al welke studie?`
+
+## Tijdlijn
+
+`3. Denk na over hoe je die gewenste situatie kan bereiken.`
+`Teken een tijdlijn waarop je de belangrijkste mijlpalen (stage, vrije ruimte, afstuderen) neerzet zoals in het voorbeeld.`
